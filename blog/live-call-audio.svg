@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e0873a"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b93a3"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="820" fill="#15171d"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#eef0f4">Live call audio: browser to transcript</text>
+  <text x="40" y="68" font-size="14" fill="#9aa2b1">Audio goes up on one path. Transcripts come back on another. A call service sits in front of the database.</text>
+
+  <g font-size="15" fill="#eef0f4" text-anchor="middle">
+    <!-- browser -->
+    <rect x="40" y="120" width="230" height="250" rx="10" fill="#16202f" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="155" y="150" font-weight="700">Browser</text>
+    <text x="155" y="170" font-size="13" fill="#9aa2b1">React and Redux</text>
+    <rect x="60" y="188" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="155" y="210" font-size="13">AudioWorklet</text>
+    <rect x="60" y="230" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="155" y="252" font-size="13">Band-pass filters (voice)</text>
+    <rect x="60" y="272" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="155" y="294" font-size="13">Buffers, retry on failure</text>
+    <rect x="60" y="322" width="190" height="34" rx="7" fill="#12241a" stroke="#2dd4bf"/>
+    <text x="155" y="344" font-size="13">Transcript on screen</text>
+
+    <!-- bff -->
+    <rect x="370" y="120" width="170" height="250" rx="10" fill="#1b1e26" stroke="#8b93a3" stroke-width="1.5"/>
+    <text x="455" y="236" font-weight="700">Node.js BFF</text>
+    <text x="455" y="258" font-size="13" fill="#9aa2b1">every stream has an id</text>
+
+    <!-- pulsar -->
+    <rect x="640" y="120" width="190" height="250" rx="10" fill="#2a1c12" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="735" y="150" font-weight="700">Apache Pulsar</text>
+    <rect x="658" y="188" width="154" height="56" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="735" y="221" font-size="13">audio topics</text>
+    <rect x="658" y="300" width="154" height="56" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="735" y="333" font-size="13">transcript topics</text>
+
+    <!-- workers -->
+    <rect x="930" y="120" width="230" height="250" rx="10" fill="#26220f" stroke="#ca8a04" stroke-width="1.5"/>
+    <text x="1045" y="150" font-weight="700">C# workers</text>
+    <text x="1045" y="170" font-size="13" fill="#9aa2b1">stream processing pipeline</text>
+    <rect x="950" y="188" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="1045" y="210" font-size="13">Audio file per call</text>
+    <rect x="950" y="230" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="1045" y="252" font-size="12">Sentiment, emotion: IBM Watson</text>
+    <rect x="950" y="272" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="1045" y="294" font-size="12">Highlights: Python ML service</text>
+    <rect x="950" y="314" width="190" height="34" rx="7" fill="#1b1e26" stroke="#242833"/>
+    <text x="1045" y="336" font-size="12">Transcript: Google Speech-to-Text</text>
+
+    <!-- storage and call service -->
+    <rect x="640" y="430" width="190" height="60" rx="10" fill="#1b1e26" stroke="#8b93a3" stroke-width="1.5"/>
+    <text x="735" y="456" font-weight="700">S3</text>
+    <text x="735" y="476" font-size="13" fill="#9aa2b1">tiered storage, old data</text>
+
+    <rect x="930" y="450" width="230" height="76" rx="10" fill="#1d1830" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text x="1045" y="482" font-weight="700">Call service</text>
+    <text x="1045" y="504" font-size="13" fill="#9aa2b1">the way to the database</text>
+
+    <rect x="930" y="596" width="230" height="64" rx="10" fill="#1b1e26" stroke="#8b93a3" stroke-width="1.5"/>
+    <text x="1045" y="624" font-weight="700">Azure Cosmos DB</text>
+    <text x="1045" y="645" font-size="13" fill="#9aa2b1">everything about a call</text>
+  </g>
+
+  <!-- audio up (orange) -->
+  <g stroke="#e0873a" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M270 216 H368"/>
+    <path d="M540 216 H656"/>
+    <path d="M812 216 H928"/>
+  </g>
+  <!-- transcripts back (teal, dashed) -->
+  <g stroke="#2dd4bf" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#b)">
+    <path d="M930 328 H814"/>
+    <path d="M658 328 H542"/>
+    <path d="M370 338 H252"/>
+  </g>
+  <!-- storage (grey) -->
+  <g stroke="#8b93a3" stroke-width="1.8" fill="none" marker-end="url(#c)">
+    <path d="M735 370 V428"/>
+    <path d="M1045 370 V448"/>
+    <path d="M1045 526 V594" marker-start="url(#c)"/>
+    <path d="M155 372 V506 H928" marker-start="url(#c)"/>
+  </g>
+
+  <g font-size="12.5" font-weight="700" text-anchor="middle">
+    <text x="319" y="206" fill="#f0a257">audio + id</text>
+    <text x="598" y="206" fill="#f0a257">produce</text>
+    <text x="870" y="206" fill="#f0a257">consume</text>
+    <text x="872" y="320" fill="#2dd4bf">message id</text>
+    <text x="600" y="320" fill="#2dd4bf">consume</text>
+    <text x="311" y="330" fill="#2dd4bf">socket.io</text>
+    <text x="772" y="404" fill="#9aa2b1" font-weight="400">old data</text>
+    <text x="1108" y="414" fill="#9aa2b1" font-weight="400">end of stream</text>
+    <text x="1100" y="564" fill="#9aa2b1" font-weight="400">read and write</text>
+    <text x="400" y="498" fill="#9aa2b1" font-weight="400">call data: recording, dashboards</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="13" fill="#eef0f4">
+    <rect x="40" y="690" width="1120" height="110" rx="8" fill="#1b1e26" stroke="#242833"/>
+    <text x="56" y="716" font-weight="700">Three deadlines</text>
+    <text x="56" y="740">Live: the transcript appears while people speak.</text>
+    <text x="56" y="762">Nearly live: AI highlights attach to a segment by its message id.</text>
+    <text x="56" y="784">After the call: sentiment and emotion dashboards, and a playable recording.</text>
+    <text x="640" y="716" font-weight="700">When things fail</text>
+    <text x="640" y="740">Connection drops: the browser keeps buffering, then retries and pushes.</text>
+    <text x="640" y="762">Reconnect: the stream id says which call it is.</text>
+    <text x="640" y="784">Processing fails: the entire stream can be reprocessed.</text>
+  </g>
+</svg>

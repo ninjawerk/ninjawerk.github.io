@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="640" fill="#15171d"/>
+  <text x="40" y="40" font-size="20" font-weight="700" fill="#eef0f4">A flight map drawn in SVG, with no map server</text>
+  <text x="40" y="62" font-size="13" fill="#9aa2b1">Three things the front end works out itself.</text>
+
+  <!-- panel 1 -->
+  <rect x="40" y="86" width="360" height="514" rx="14" fill="#0e0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="60" y="118" font-size="15" font-weight="700" fill="#eef0f4">1  Position to a point, then smooth</text>
+  <rect x="60" y="136" width="320" height="44" rx="8" fill="#1b1e26"/>
+  <text x="76" y="163" font-size="13" fill="#9aa2b1">every few seconds:</text>
+  <text x="206" y="163" font-size="13" font-weight="700" fill="#2dd4bf">longitude, latitude</text>
+  <text x="220" y="204" font-size="12" fill="#9aa2b1" text-anchor="middle">trigonometry</text>
+  <path d="M220 210 V232" stroke="#9aa2b1" stroke-width="1.5"/><path d="M214 226 L220 236 L226 226" fill="none" stroke="#9aa2b1" stroke-width="1.5"/>
+  <rect x="60" y="244" width="320" height="250" rx="8" fill="#12151c" stroke="#242833"/>
+  <path d="M80 440 C130 380 190 330 250 300 S340 270 360 262" fill="none" stroke="#3a4152" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="120" cy="396" r="6" fill="#2dd4bf"/><circle cx="232" cy="308" r="6" fill="#2dd4bf"/>
+  <g fill="#f0a257"><circle cx="142" cy="376" r="3"/><circle cx="164" cy="357" r="3"/><circle cx="186" cy="339" r="3"/><circle cx="209" cy="322" r="3"/></g>
+  <text x="98" y="420" font-size="11" fill="#2dd4bf">update</text><text x="240" y="298" font-size="11" fill="#2dd4bf">next update</text>
+  <text x="80" y="330" font-size="11" fill="#f0a257">points I calculate</text>
+  <text x="60" y="524" font-size="13" fill="#cfd4dd">Each update becomes a point on the</text>
+  <text x="60" y="544" font-size="13" fill="#cfd4dd">hand-drawn map. The points in between</text>
+  <text x="60" y="564" font-size="13" fill="#cfd4dd">are calculated, so the plane moves smoothly.</text>
+
+  <!-- panel 2 -->
+  <rect x="420" y="86" width="360" height="514" rx="14" fill="#0e0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="440" y="118" font-size="15" font-weight="700" fill="#eef0f4">2  Off the planned route</text>
+  <rect x="440" y="136" width="320" height="358" rx="8" fill="#12151c" stroke="#242833"/>
+  <path d="M460 450 L540 380 L620 320 L700 240 L740 190" fill="none" stroke="#3a4152" stroke-width="2" stroke-dasharray="5 5"/>
+  <g fill="#9aa2b1"><circle cx="460" cy="450" r="4"/><circle cx="540" cy="380" r="4"/><circle cx="700" cy="240" r="4"/><circle cx="740" cy="190" r="4"/></g>
+  <circle cx="620" cy="320" r="7" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="620" cy="320" r="3" fill="#2dd4bf"/>
+  <text x="600" y="346" font-size="11" fill="#2dd4bf">nearest planned waypoint</text>
+  <path d="M560 250 L608 308" stroke="#f0a257" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <g transform="translate(560 250) rotate(140)"><path d="M0 -14 L8 10 L0 5 L-8 10 Z" fill="#f0a257"/></g>
+  <text x="456" y="222" font-size="11" fill="#f0a257">aircraft, off the route</text>
+  <text x="470" y="474" font-size="11" fill="#9aa2b1">planned trajectory</text>
+  <text x="440" y="524" font-size="13" fill="#cfd4dd">Trigonometry and Manhattan distance find</text>
+  <text x="440" y="544" font-size="13" fill="#cfd4dd">the nearest planned waypoint. The icon</text>
+  <text x="440" y="564" font-size="13" fill="#cfd4dd">turns towards it, so passengers do not panic.</text>
+
+  <!-- panel 3 -->
+  <rect x="800" y="86" width="360" height="514" rx="14" fill="#0e0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="820" y="118" font-size="15" font-weight="700" fill="#eef0f4">3  The route that left the map</text>
+  <text x="820" y="150" font-size="12" font-weight="700" fill="#ef6a6a">Before: one line</text>
+  <rect x="820" y="160" width="320" height="140" rx="8" fill="#12151c" stroke="#242833"/>
+  <path d="M1050 200 L1140 180" stroke="#ef6a6a" stroke-width="2"/>
+  <path d="M1140 180 L820 262" stroke="#ef6a6a" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M820 262 L900 250" stroke="#ef6a6a" stroke-width="2"/>
+  <circle cx="1050" cy="200" r="4" fill="#9aa2b1"/><circle cx="900" cy="250" r="4" fill="#9aa2b1"/>
+  <text x="836" y="290" font-size="11" fill="#ef6a6a">one line cannot leave one side and come back from the other</text>
+  <text x="820" y="334" font-size="12" font-weight="700" fill="#2dd4bf">After: split at the longitude jump</text>
+  <rect x="820" y="344" width="320" height="140" rx="8" fill="#12151c" stroke="#242833"/>
+  <path d="M1050 384 L1140 364" stroke="#2dd4bf" stroke-width="2"/>
+  <path d="M820 446 L900 434" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="1050" cy="384" r="4" fill="#9aa2b1"/><circle cx="900" cy="434" r="4" fill="#9aa2b1"/>
+  <text x="1040" y="410" font-size="11" fill="#2dd4bf">segment 1</text><text x="836" y="470" font-size="11" fill="#2dd4bf">segment 2</text>
+  <text x="820" y="524" font-size="13" fill="#cfd4dd">Replaying recorded flights caught it.</text>
+  <text x="820" y="544" font-size="13" fill="#cfd4dd">The route is now drawn in segments,</text>
+  <text x="820" y="564" font-size="13" fill="#cfd4dd">cut where the longitude jumps.</text>
+</svg>

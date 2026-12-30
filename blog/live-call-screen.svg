@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="780" fill="#15171d"/>
+  <text x="40" y="40" font-size="20" font-weight="700" fill="#eef0f4">Sketch: the call screen while a call is live</text>
+  <text x="40" y="62" font-size="13" fill="#9aa2b1">Three writers on one screen: the transcript stream, the late AI highlights, and the user.</text>
+
+  <!-- app frame -->
+  <rect x="40" y="84" width="1120" height="666" rx="14" fill="#0e0f13" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- top bar -->
+  <rect x="40" y="84" width="1120" height="58" rx="14" fill="#1b1e26"/>
+  <rect x="40" y="120" width="1120" height="22" fill="#1b1e26"/>
+  <circle cx="70" cy="113" r="7" fill="#ef4444"/>
+  <text x="86" y="118" font-size="15" font-weight="700" fill="#eef0f4">On call</text>
+  <text x="150" y="118" font-size="15" fill="#9aa2b1">04:12</text>
+  <text x="214" y="118" font-size="14" fill="#9aa2b1">Prospect · Acme Ltd</text>
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="700" y="100" width="130" height="26" rx="13" fill="#12241a" stroke="#2dd4bf"/>
+    <text x="765" y="117" fill="#2dd4bf">Transcript: live</text>
+    <rect x="840" y="100" width="170" height="26" rx="13" fill="#2a1c12" stroke="#e0873a"/>
+    <text x="925" y="117" fill="#f0a257">Highlights: catching up</text>
+    <rect x="1016" y="100" width="134" height="26" rx="13" fill="#1b1e26" stroke="#8b93a3"/>
+    <text x="1083" y="117" font-size="11.5" fill="#9aa2b1">Sentiment: after call</text>
+  </g>
+
+  <!-- transcript column -->
+  <line x1="800" y1="142" x2="800" y2="750" stroke="#242833"/>
+  <text x="64" y="172" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1.5">TRANSCRIPT</text>
+
+  <g font-size="14" fill="#eef0f4">
+    <!-- seg 1 agent -->
+    <text x="64" y="200" font-size="11.5" fill="#9aa2b1">You · 03:31</text>
+    <rect x="64" y="208" width="470" height="44" rx="10" fill="#1b1e26" stroke="#242833"/>
+    <text x="80" y="235">Thanks for making time. How are you handling renewals today?</text>
+
+    <!-- seg 2 customer, AI highlight -->
+    <text x="776" y="278" font-size="11.5" fill="#9aa2b1" text-anchor="end">Customer · 03:38</text>
+    <rect x="250" y="286" width="526" height="64" rx="10" fill="#2a1c12" stroke="#e0873a" stroke-width="1.5"/>
+    <text x="266" y="312">Mostly spreadsheets. We lose track of them every quarter,</text>
+    <text x="266" y="333">and it costs us real money.</text>
+    <rect x="250" y="356" width="104" height="20" rx="10" fill="#e0873a"/>
+    <text x="302" y="370" font-size="11" font-weight="700" fill="#1a0f05" text-anchor="middle">AI highlight</text>
+    <text x="364" y="370" font-size="11.5" fill="#9aa2b1">arrived after the text</text>
+
+    <!-- seg 3 agent -->
+    <text x="64" y="402" font-size="11.5" fill="#9aa2b1">You · 03:52</text>
+    <rect x="64" y="410" width="400" height="44" rx="10" fill="#1b1e26" stroke="#242833"/>
+    <text x="80" y="437">Who signs off on a change like this on your side?</text>
+
+    <!-- seg 4 customer, user highlight + note + toolbar -->
+    <text x="776" y="480" font-size="11.5" fill="#9aa2b1" text-anchor="end">Customer · 04:01</text>
+    <rect x="290" y="488" width="486" height="44" rx="10" fill="#12241a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="306" y="515">That would be our finance director. Budget is set in March.</text>
+    <rect x="290" y="538" width="112" height="20" rx="10" fill="#2dd4bf"/>
+    <text x="346" y="552" font-size="11" font-weight="700" fill="#06231f" text-anchor="middle">Your highlight</text>
+    <rect x="412" y="538" width="72" height="20" rx="10" fill="none" stroke="#2dd4bf"/>
+    <text x="448" y="552" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="middle">1 note</text>
+    <!-- hover toolbar -->
+    <rect x="590" y="438" width="186" height="30" rx="8" fill="#1b1e26" stroke="#8b93a3"/>
+    <text x="604" y="458" font-size="12" fill="#eef0f4">★ Highlight</text>
+    <line x1="682" y1="444" x2="682" y2="462" stroke="#8b93a3"/>
+    <text x="694" y="458" font-size="12" fill="#eef0f4">✎ Add note</text>
+
+    <!-- seg 5 agent, in progress -->
+    <text x="64" y="590" font-size="11.5" fill="#9aa2b1">You · 04:10</text>
+    <rect x="64" y="598" width="330" height="44" rx="10" fill="#1b1e26" stroke="#242833" stroke-dasharray="5 4"/>
+    <text x="80" y="625" fill="#9aa2b1">Got it. So if we could show you by</text>
+    <circle cx="322" cy="620" r="3" fill="#9aa2b1"/><circle cx="334" cy="620" r="3" fill="#6b7280"/><circle cx="346" cy="620" r="3" fill="#3a4150"/>
+  </g>
+
+  <!-- connection bar -->
+  <rect x="64" y="690" width="712" height="38" rx="8" fill="#1b1e26" stroke="#242833"/>
+  <circle cx="84" cy="709" r="5" fill="#f0a257"/>
+  <text x="98" y="714" font-size="12.5" fill="#eef0f4">Connection lost. Still recording. Audio is buffered, retrying.</text>
+
+  <!-- side panel -->
+  <text x="824" y="172" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1.5">NOTES</text>
+  <rect x="824" y="184" width="312" height="92" rx="10" fill="#1b1e26" stroke="#2dd4bf"/>
+  <text x="840" y="208" font-size="11.5" fill="#2dd4bf">On Customer · 04:01</text>
+  <text x="840" y="232" font-size="13.5" fill="#eef0f4">Decision maker is finance.</text>
+  <text x="840" y="252" font-size="13.5" fill="#eef0f4">Follow up before March budget.</text>
+  <rect x="824" y="288" width="312" height="44" rx="10" fill="#0e0f13" stroke="#242833" stroke-dasharray="5 4"/>
+  <text x="840" y="315" font-size="13" fill="#6b7280">Write a note…</text>
+
+  <text x="824" y="372" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1.5">HIGHLIGHTS</text>
+  <rect x="824" y="384" width="312" height="40" rx="10" fill="#1b1e26" stroke="#e0873a"/>
+  <text x="840" y="409" font-size="13" fill="#eef0f4">Mostly spreadsheets. We lose track…</text>
+  <text x="1120" y="409" font-size="11.5" fill="#f0a257" text-anchor="end">AI · 03:38</text>
+  <rect x="824" y="432" width="312" height="40" rx="10" fill="#1b1e26" stroke="#2dd4bf"/>
+  <text x="840" y="457" font-size="13" fill="#eef0f4">That would be our finance director…</text>
+  <text x="1120" y="457" font-size="11.5" fill="#2dd4bf" text-anchor="end">You · 04:01</text>
+
+  <text x="824" y="512" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1.5">AFTER THE CALL</text>
+  <rect x="824" y="524" width="312" height="204" rx="10" fill="#0e0f13" stroke="#242833" stroke-dasharray="5 4"/>
+  <text x="840" y="550" font-size="13" fill="#9aa2b1">Sentiment and emotion</text>
+  <polyline points="840,640 880,620 920,632 960,596 1000,606 1040,580 1080,592 1120,570" fill="none" stroke="#3a4150" stroke-width="2"/>
+  <text x="840" y="676" font-size="13" fill="#9aa2b1">Playable recording</text>
+  <rect x="840" y="688" width="280" height="6" rx="3" fill="#242833"/>
+  <circle cx="840" cy="691" r="7" fill="#3a4150"/>
+  <text x="980" y="716" font-size="11.5" fill="#6b7280" text-anchor="middle">filled in when the call ends</text>
+</svg>
